@@ -1,19 +1,22 @@
+
 <div align="center">
-  <img src="assets/github-banner.png" width="100%" alt="Sachin Kumar AI Banner"/>
-</div>
-# -Sachin05Kr
-# Hey, I'm Sachin Kumar 👋
+
+<img src="github-banner.png" width="100%" alt="Sachin Kumar - Neural Network Universe"/>
+
+<br/>
+
+# 👋 Hey, I'm Sachin Kumar
 
 ### Aspiring AI / Machine Learning Engineer
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Exploring+Artificial+Intelligence;Learning+Machine+Learning;Building+Intelligent+Solutions;Passionate+about+Mathematics" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Exploring+Artificial+Intelligence;Learning+Machine+Learning;Understanding+Mathematics+Behind+AI;Building+Intelligent+Solutions" />
 
 <p>
   <a href="https://github.com/Sachin05Kr">
-    <img src="https://img.shields.io/badge/GitHub-Sachin05Kr-181717?style=for-the-badge&logo=github" />
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
   <a href="https://www.linkedin.com/in/sachin-kumar-0a56383b2/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
 </p>
 
@@ -21,28 +24,36 @@
 
 ---
 
-## 👨‍💻 About Me
+## 🧠 About Me
 
-- 🎓 Computer Science undergraduate.
-- 🤖 Interested in Artificial Intelligence and Machine Learning.
-- 📐 Fascinated by Mathematics and ML algorithms.
-- 🧠 Currently strengthening my Python and ML foundations.
-- 🚀 Working on practical Machine Learning projects.
-- 🎯 Goal: Become an AI/ML Engineer.
+- 🎓 Computer Science undergraduate at Siksha 'O' Anusandhan University.
+- 🤖 Aspiring AI / Machine Learning Engineer.
+- 📐 Interested in Mathematics, Statistics and ML algorithms.
+- 💻 Learning Python and strengthening my programming foundations.
+- 🚀 Exploring practical Machine Learning applications.
+- 🎯 Focused on building intelligent solutions to real-world problems.
 
 ---
 
-## 🛠️ Tech Stack
+## ⚡ Technologies & Tools
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,java,git,github,vscode" />
-</p>
+<div align="center">
 
-<p align="center">
-  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy" />
-  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas" />
-  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" />
-</p>
+### Programming Languages
+
+<img src="https://skillicons.dev/icons?i=python,java" />
+
+### Libraries & Machine Learning
+
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+<img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
+
+### Development Tools
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode" />
+
+</div>
 
 ---
 
@@ -50,13 +61,16 @@
 
 ### 🚲 Bike Rental Demand Prediction
 
-Machine Learning project focused on predicting bike rental demand using data analysis and regression models.
+A Machine Learning project focused on predicting bike rental demand using historical data and regression techniques.
 
-**Tech:** Python, Pandas, NumPy, Machine Learning
+**Technologies:**
+- Python
+- Pandas
+- NumPy
+- Scikit-learn
+- Machine Learning
 
-[View Project](https://github.com/Sachin05Kr/bike-rental-demand-prediction)
-
-*Currently under development.*
+**Current focus:** Model development, performance evaluation and improving prediction accuracy.
 
 ---
 
@@ -64,19 +78,33 @@ Machine Learning project focused on predicting bike rental demand using data ana
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Sachin05Kr&show_icons=true&theme=tokyonight&hide_border=true" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Sachin05Kr&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sachin05Kr&layout=compact&theme=tokyonight&hide_border=true" />
+<br/><br/>
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sachin05Kr&layout=compact&theme=tokyonight&hide_border=true"/>
 
 </div>
 
 ---
 
-## 🐍 Contribution Snake
+## 🐍 My Contribution Snake
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Sachin05Kr/Sachin05Kr/output/github-snake.svg" alt="Contribution Snake" />
+<img src="https://raw.githubusercontent.com/Sachin05Kr/-Sachin05Kr/output/github-snake.svg" width="100%" alt="GitHub Contribution Snake"/>
+
+</div>
+
+---
+
+## 🌌 My Philosophy
+
+<div align="center">
+
+### "Dream Big. Build Better. Never Stop Learning."
+
+*Every algorithm begins with curiosity.*
 
 </div>
 
@@ -84,18 +112,18 @@ Machine Learning project focused on predicting bike rental demand using data ana
 
 ## 🤝 Connect With Me
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/sachin-kumar-0a56383b2/">
-    LinkedIn
-  </a>
-  &nbsp; | &nbsp;
-  <a href="https://github.com/Sachin05Kr">
-    GitHub
-  </a>
-</p>
-
 <div align="center">
 
-### Thanks for visiting my profile! ⭐
+<a href="https://github.com/Sachin05Kr">
+  <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github"/>
+</a>
+
+<a href="https://www.linkedin.com/in/sachin-kumar-0a56383b2/">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
+</a>
+
+<br/><br/>
+
+**Thanks for visiting my profile! ⭐**
 
 </div>
